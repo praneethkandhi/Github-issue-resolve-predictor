@@ -7,12 +7,15 @@ from datetime import datetime
 from scipy.sparse import hstack, csr_matrix
 from pathlib import Path
 
-# Page configuration
+
 st.set_page_config(
-    page_title="GitHub Issue Intelligence",
-    page_icon="🐙",
+    page_title="GitHub Issue resolution predictor",
+    page_icon=str(
+        Path(__file__).parent / "assets" / "github with magnifying glass.png"
+    ),
     layout="centered"
 )
+
 
 # Custom styling
 st.markdown("""
@@ -73,8 +76,8 @@ threshold = bundle["threshold"]
 # Header
 st.markdown("""
 <div class="hero">
-    <h1>🐙 GitHub Issue resolution </h1>
-    <p>AI-powered prediction of GitHub issue resolution time.</p>
+    <h1>  GitHub Issue resolution predictor</h1>
+    <p>Predicts whether a GitHub issue will be closed within 7 days.</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -97,7 +100,7 @@ with st.container(border=True):
         height=180
     )
 
-    predict = st.button("🔍 Predict Resolution", type="primary")
+    predict = st.button(" Predict Resolution", type="primary")
 
 # Prediction
 if predict:
@@ -149,9 +152,9 @@ if predict:
         st.progress(float(score))
 
         if score >= threshold:
-            st.success("✅ Likely to be closed within 7 days.")
+            st.success("Likely to be closed within 7 days.")
         else:
-            st.warning("⏳ Unlikely to be closed within 7 days.")
+            st.warning(" Unlikely to be closed within 7 days.")
 
         st.caption(
             "This is a model score, not a calibrated probability. "
@@ -161,7 +164,3 @@ if predict:
 # Footer
 st.divider()
 
-st.caption(
-    "GitHub Issue Intelligence | Machine Learning Project | "
-    "Built with Python, Scikit-learn and Streamlit"
-)
