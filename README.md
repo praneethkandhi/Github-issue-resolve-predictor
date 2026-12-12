@@ -8,7 +8,7 @@ GitHub repositories receive many issues, but maintainers need to understand whic
 
 This project uses issue titles, descriptions, and creation-time features to predict the likelihood of closure within 7 days.
 
-##App link
+## App link
 https://gith-issue-resolution-predictor.streamlit.app/
 
 ## Tech Stack
