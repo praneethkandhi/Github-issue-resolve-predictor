@@ -1,4 +1,4 @@
-# GitHub Issue Intelligence
+# GitHub Issue resolution predictor
 
 A machine learning project that predicts whether a GitHub issue will be closed within 7 days of its creation.
 
@@ -34,7 +34,7 @@ The model was evaluated on a chronological test set.
 - Structured features: 7 engineered features
 - Decision threshold: 0.55
 
-The dataset is imbalanced, with approximately 8.6% positive cases in the test set. PR-AUC is therefore more informative than accuracy alone.
+Note : The dataset is imbalanced, with approximately 8.6% positive cases in the test set. PR-AUC is therefore more informative than accuracy alone.
 
 ## Project Structure
 
